@@ -103,9 +103,29 @@ AI-generated outputs are evaluated through functional testing, historical simula
 - Implemented historical replay and simulation capabilities.
 - Investigated and tested system restart and recovery behavior.
 
-## Demonstrations
+## Software Demonstrations
 
-Technical demonstrations and reviewed interface screenshots are available upon request.
+### Momentum Visualization
+
+Interactive multi-symbol visualization featuring time-series analysis, event markers, episode tracking, and dynamic market monitoring.
+
+![Momentum Graph](Momentum%20Graph.png)
+
+### Multi-Timeframe Momentum Heatmap
+
+Color-coded visualization of market behavior across multiple symbols and time intervals, including 5-second, 15-second, 30-second, and 60-second calculations.
+
+![Momentum Heat Map](Momentum%20Heat%20Map.png)
+
+### Historical Replay and Market Screener
+
+Historical event processing environment featuring replay clock management, data processing counters, market halt tracking, and ranked market screening.
+
+![Screener](Screener.png)
+
+*Displayed market movements do not represent realized trading profits.*
+
+Additional technical demonstrations are available upon request.
 
 ## Intellectual Property
 
